@@ -1,0 +1,27 @@
+# Neovim cache & swap
+.cache/
+.shada
+*~
+*.swp
+*.swo
+*.lock
+
+# Runtime files / compiled plugins
+plugins/
+**/node_modules/
+**/vendor/
+
+# Language server binaries (if not in `nvim` runtime path)
+**/*.so
+**/*.dll
+**/*.dylib
+
+# Secrets
+secrets/
+*.key
+*.pem
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
